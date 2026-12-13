@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "MCP-server til DBA (dba.dk): søg brugte ting, vurder om prisen er fair, og overvåg søgninger.",
   "license": "MIT",
-  "author": "Martin Løbel",
+  "author": "Oliver Løbel",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Bilmpz/DBA.mcp.git"
